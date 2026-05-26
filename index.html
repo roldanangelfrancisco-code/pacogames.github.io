@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paco Games</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#0f0f0f;
+            color:white;
+        }
+
+        header{
+            background:linear-gradient(90deg,#6a00ff,#00b7ff);
+            padding:20px;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:45px;
+        }
+
+        nav{
+            background:#1a1a1a;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#00b7ff;
+        }
+
+        .hero{
+            height:400px;
+            background:url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1600&auto=format&fit=crop') center/cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+        }
+
+        .hero h2{
+            font-size:50px;
+            background:rgba(0,0,0,0.6);
+            padding:20px;
+            border-radius:15px;
+        }
+
+        .games{
+            padding:50px 20px;
+        }
+
+        .games h2{
+            text-align:center;
+            margin-bottom:30px;
+            font-size:35px;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            gap:25px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:#1c1c1c;
+            width:300px;
+            border-radius:15px;
+            overflow:hidden;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:scale(1.05);
+        }
+
+        .card img{
+            width:100%;
+            height:180px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:20px;
+        }
+
+        .card-content h3{
+            margin-bottom:10px;
+        }
+
+        .card-content p{
+            color:#cfcfcf;
+        }
+
+        footer{
+            background:#111;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Paco Games</h1>
+        <p>Tu mundo gamer</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Juegos</a>
+        <a href="#">Noticias</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Bienvenido al universo gamer</h2>
+    </section>
+
+    <section class="games">
+        <h2>Juegos Populares</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200&auto=format&fit=crop">
+                <div class="card-content">
+                    <h3>Battle Zone</h3>
+                    <p>Un juego lleno de acción y aventuras online.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?q=80&w=1200&auto=format&fit=crop">
+                <div class="card-content">
+                    <h3>Speed Racing</h3>
+                    <p>Compite en carreras extremas y desbloquea autos.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop">
+                <div class="card-content">
+                    <h3>Galaxy War</h3>
+                    <p>Explora galaxias y derrota enemigos espaciales.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Paco Games - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
